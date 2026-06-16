@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/avaliacao.css">
+    <link rel="icon" type="image/png" href="../imgs/favicon.png">
+</head>
+
+<body>
+    <header class="topo">
+
+
+        <h2>Mind the Bet</h2>
+
+        <nav>
+            <ul>
+                <li><a href="#">Dashboard</a></li>
+                <li><a href="#ferramentas">Ferramentas</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <main class="dashboard">
+
+        <h1 id="boasVindas"></h1>
+        <div class="estatisticas">
+
+            <div class="card-estatistica">
+
+                <h3>Ferramentas</h3>
+
+                <p id="totalFerramentas"></p>
+
+            </div>
+
+            <div class="card-estatistica">
+
+                <h3>Perguntas</h3>
+
+                <p id="totalPerguntas"></p>
+
+            </div>
+
+            <div class="card-estatistica">
+
+                <h3>Objetivo</h3>
+
+                <p id="objetivo"></p>
+
+            </div>
+            <div class="card-estatistica">
+
+                <h3>Última ação</h3>
+
+
+                <p id="ultimaAcao"> Nenhuma ação realizada</p>
+
+
+            </div>
+        </div>
+        <div class="ferramentas" id="ferramentas">
+
+            <div class="ferramenta">
+
+                <h2>Simulador de Probabilidades</h2>
+
+
+                <p> Veja como resultados acumulados podem variar ao longo do tempo.</p>
+
+
+
+                <label for="valor"> Valor da aposta:</label>
+
+
+                <input type="number" id="valor">
+
+
+                <label for="tentativas"> Quantidade de apostas: </label>
+
+
+                <input type="number" id="tentativas">
+
+                <button id="simular">
+
+                    Simular
+
+                </button>
+
+                <p id="resultado"></p>
+
+            </div>
+
+            <div class="ferramenta">
+
+                <h2>Prejuízo Invisível</h2>
+                <p>Calcule perdas acumuladas.</p>
+
+                <label for="gastoDiario"> Valor diário:</label>
+
+
+                <input type="number" id="gastoDiario">
+
+                <label for="dias"> Quantidade de dias:</label>
+
+
+                <input type="number" id="dias">
+
+                <button id="calcular"> Calcular</button>
+
+                <p id="resultadoGasto"></p>
+
+            </div>
+        </div>
+        <div class="ferramenta termometro">
+
+            <h2>Termômetro de Risco</h2>
+            <p>Faça uma autoavaliação.</p>
+            <h2>Termômetro de Comportamento</h2>
+
+            <p>
+                Responda às perguntas abaixo:
+            </p>
+
+            <div class="checkbox-container">
+
+                <input type="checkbox" id="pergunta1">
+
+                <label for="pergunta1">
+
+                    Você já gastou mais do que planejava?
+
+                </label>
+
+            </div>
+
+            <div class="checkbox-container">
+
+                <input type="checkbox" id="pergunta2">
+
+                <label for="pergunta2">
+
+                    Você pensa frequentemente em apostar?
+
+                </label>
+
+            </div>
+
+            <div class="checkbox-container">
+
+                <input type="checkbox" id="pergunta3">
+
+                <label for="pergunta3">
+
+                    Você já tentou recuperar perdas apostando novamente?
+
+                </label>
+
+            </div>
+            <div class="checkbox-container">
+
+                <input type="checkbox" id="pergunta4">
+
+                <label for="pergunta4">
+
+                    Você já deixou de fazer alguma atividade para apostar?
+
+                </label>
+
+            </div>
+
+            <div class="checkbox-container">
+
+                <input type="checkbox" id="pergunta5">
+
+                <label for="pergunta5">
+
+                    Você sente frustração quando não consegue apostar?
+
+                </label>
+
+            </div>
+
+            <div class="checkbox-container">
+
+                <input type="checkbox" id="pergunta6">
+
+                <label for="pergunta6">
+
+                    Você já escondeu de alguém o quanto apostou?
+
+                </label>
+
+            </div>
+
+            <div class="checkbox-container">
+
+                <input type="checkbox" id="pergunta7">
+
+                <label for="pergunta7">
+
+                    Você já tentou parar ou diminuir e teve dificuldade?
+
+                </label>
+
+            </div>
+
+            <div class="checkbox-container">
+
+                <input type="checkbox" id="pergunta8">
+
+                <label for="pergunta8">
+
+                    Você costuma apostar para tentar recuperar perdas anteriores?
+
+                </label>
+
+            </div>
+
+            <br><br>
+
+            <button id="analisar">Ver resultado</button>
+            <p id="resultadoTermometro"></p>
+            <div class="barra-risco">
+
+                <div id="nivelRisco"></div>
+
+            </div>
+        </div>
+
+
+        <button id="sair"> Sair</button>
+    </main>
+    <footer>
+        <h3>Mind the Bet</h3>
+        <p>Projeto desenvolvido para conscientização sobre apostas e tomada de decisões responsáveis.</p>
+
+        <p>Desenvolvido por Gabriel Motta, Gabriel Santos,Guilherme da silva barros</p>
+        <p>© 2026 - Todos os direitos reservados</p>
+    </footer>
+    <script src="../java script/avaliacao.js"></script>
+</body>
+
+</html>
