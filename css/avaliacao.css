@@ -157,6 +157,13 @@ button:hover{
     font-weight:bold;
 
 }
+.resultado h3{
+    margin-bottom: 10px;
+}
+.resultado p{
+    margin: 6px 0;
+
+}
 
 .sucesso{
     background-color:rgba(34,197,94,.15);
@@ -319,6 +326,53 @@ button:hover{
     animation:aparecer 1.6s ease forwards;
 
 }
+.grafico-container{
+    margin-top:20px;
+}
+
+#graficoPerdas{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+
+}
+
+.barraGrafico{
+    background-color:#7C3AED;
+    height:25px;
+    border-radius:10px;
+    transition:0.5s;
+
+}
+
+.linhaGrafico{
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+}
+
+.labelGrafico{
+    width:70px;
+    font-weight:bold;
+
+}
+.resultado{
+    margin-top: 20px;
+    font-size: 1rem;
+    font-weight: bold;
+
+}
+
+.recomendacao{
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 10px;
+    background-color: rgba(255,255,255,0.05);
+    color: var(--cor-texto-secundario);
+    line-height: 1.6;
+
+}
 footer{
     margin-top: 80px;
     padding: 40px 60px;
@@ -334,4 +388,118 @@ footer p{
     margin: 10px 0;
     color: var(--cor-texto-secundario);
     line-height: 1.6;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px){
+
+    /* Header */
+
+    header{
+        padding: 15px;
+    }
+
+    nav{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    #boasVindas{
+        font-size: 2rem;
+        line-height: 1.2;
+        word-break: break-word;
+    }
+
+    .estatisticas{
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .card-estatistica{
+        width: 100%;
+    }
+
+    .ferramentas{
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .ferramenta{
+        width: 100%;
+    }
+
+    input,
+    select,
+    button{
+        width: 100%;
+    }
+
+    .simulador{
+        padding: 20px;
+    }
+
+
+    .prejuizo{
+        padding: 20px;
+    }
+
+    .termometro{
+        padding: 20px;
+    }
+
+    .checkbox-container{
+        width: 100%;
+    }
+
+    .checkbox-container label{
+        font-size: 0.95rem;
+    }
+
+
+    .barra-risco{
+        width: 100%;
+    }
+
+    /* Footer */
+
+    footer{
+        text-align: center;
+        padding: 30px 20px;
+    }
+
 }

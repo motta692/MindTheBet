@@ -33,25 +33,26 @@
 
             <div class="card-estatistica">
 
-                <h3>Ferramentas</h3>
+                <h3>Simulações</h3>
 
-                <p id="totalFerramentas"></p>
-
-            </div>
-
-            <div class="card-estatistica">
-
-                <h3>Perguntas</h3>
-
-                <p id="totalPerguntas"></p>
+                <p id="contadorSimulacoes">0</p>
 
             </div>
 
             <div class="card-estatistica">
 
-                <h3>Objetivo</h3>
+                <h3>Avaliações</h3>
 
-                <p id="objetivo"></p>
+                <p id="contadorAvaliacoes">0</p>
+
+            </div>
+
+            <div class="card-estatistica">
+
+                <h3>Perfil</h3>
+
+                <p id="perfilRisco">Não Avaliado</p>
+
 
             </div>
             <div class="card-estatistica">
@@ -114,6 +115,15 @@
                 <button id="calcular"> Calcular</button>
 
                 <p id="resultadoGasto"></p>
+                <div class="grafico-container">
+
+                    <h3>Projeção de Gastos</h3>
+
+                    <div id="graficoPerdas">
+                        
+                    </div>
+
+                </div>
 
             </div>
         </div>
@@ -225,12 +235,14 @@
             <br><br>
 
             <button id="analisar">Ver resultado</button>
-            <p id="resultadoTermometro"></p>
             <div class="barra-risco">
 
                 <div id="nivelRisco"></div>
 
             </div>
+            <div id="resultadoTermometro" class="resultado"></div>
+
+            <div id="recomendacaoTermometro" class="recomendacao"></div>
         </div>
 
 
